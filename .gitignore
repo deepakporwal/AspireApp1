@@ -1,0 +1,11 @@
+﻿/AspireApp1.AppHost/bin/Debug/net8.0
+/AspireApp1.ApiService/bin/Debug/net8.0
+/AspireApp1.ApiService/obj
+/AspireApp1.AppHost/obj
+/AspireApp1.ServiceDefaults/obj
+/AspireApp1.Tests/obj
+/AspireApp1.Tests/AspireApp1.Tests.csproj
+/AspireApp1.Tests/bin/Debug/net8.0
+/AspireApp1.Web/bin/Debug/net8.0
+/AspireApp1.ServiceDefaults/bin/Debug/net8.0
+/AspireApp1.Web/obj
